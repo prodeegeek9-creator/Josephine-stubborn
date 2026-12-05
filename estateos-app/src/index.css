@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-[#f8f7fd] font-sans text-ink;
+  }
+  ::selection {
+    @apply bg-brand-200 text-brand-900;
+  }
+}
